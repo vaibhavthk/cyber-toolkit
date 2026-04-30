@@ -1,0 +1,5 @@
+# Mock threat-intel blacklist (RFC 5737 documentation IPs)
+203.0.113.10
+203.0.113.77
+198.51.100.44
+198.51.100.99
