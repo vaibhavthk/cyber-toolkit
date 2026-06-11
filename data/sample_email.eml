@@ -1,0 +1,5 @@
+From: "IT Support" <support@example.com>
+Reply-To: helpdesk@suspicious-domain.example
+Return-Path: <bounce@mailer-unknown.example>
+Authentication-Results: mx.example.org; spf=fail; dkim=none; dmarc=fail
+Subject: Urgent Password Reset Required
