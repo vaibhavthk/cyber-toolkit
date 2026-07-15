@@ -1,0 +1,5 @@
+id,direction,protocol,source,destination_port,action
+1,inbound,tcp,0.0.0.0/0,22,ALLOW
+2,inbound,tcp,10.0.0.0/8,443,ALLOW
+3,inbound,tcp,0.0.0.0/0,3389,ALLOW
+4,inbound,any,0.0.0.0/0,any,DENY
