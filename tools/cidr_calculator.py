@@ -35,3 +35,5 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+# Edge case note: IPv4 /31 (RFC 3021) and /32 single-host routes are preserved safely.
