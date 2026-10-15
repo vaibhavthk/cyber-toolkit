@@ -14,3 +14,7 @@
 - `nmap -oA scan_name <target>` — Save normal, XML, and grepable output
 
 > Only scan systems and networks you own or have explicit written permission to test.
+
+## NSE Script Categories
+- `safe`, `default`, `discovery`, `vuln`, `auth`
+- Example: `nmap --script=ssl-enum-ciphers -p 443 <target>`
