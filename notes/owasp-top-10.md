@@ -10,3 +10,6 @@
 8. **Software and Data Integrity Failures** — Verify signatures and CI/CD pipelines.
 9. **Security Logging and Monitoring Failures** — Log auth events, protect logs, alert on anomalies.
 10. **Server-Side Request Forgery (SSRF)** — Allowlist outbound hosts and block metadata IPs.
+
+## Quick Triage Tip
+Pair OWASP Top 10 reviews with automated SAST, dependency scanning, and header checks (`tools/header_auditor.py`).
