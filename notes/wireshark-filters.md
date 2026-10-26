@@ -8,3 +8,6 @@
 - `tls.handshake.type == 1` — TLS Client Hello frames
 - `tcp.analysis.retransmission` — Packet retransmissions
 - `icmp` — ICMP echo requests and replies
+
+## Triage Tip
+Use **Statistics -> Conversations** in Wireshark to quickly spot top talkers and unexpected long-lived flows.
