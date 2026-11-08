@@ -7,3 +7,6 @@
 - Scheduled tasks: `ls -la /etc/cron* && crontab -l`
 - Listening internal services: `ss -tulnp`
 - Environment variables & history for leaked secrets
+
+## Defensive Takeaway
+Audit sudoers regularly with `visudo -c` and remove unused SUID bits (`chmod u-s`).
