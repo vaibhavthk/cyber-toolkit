@@ -2,3 +2,4 @@
 # Optional packages for extended network/HTTP checks:
 # requests>=2.31.0
 # dnspython>=2.6.0
+# Test runner uses stdlib unittest: python -m unittest discover -s tests
