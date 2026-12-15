@@ -15,3 +15,11 @@ python tools/sha256_hasher.py --help
 ```
 
 > **Note:** Intended strictly for authorized testing, defensive analysis, and education.
+
+## Running Tests
+```bash
+python -m unittest discover -s tests -v
+```
+
+## Contributing
+Add standalone tools to `tools/`, concise reference guides to `notes/`, and mock test inputs to `data/`.
