@@ -49,7 +49,7 @@ def main() -> int:
         print(f"  [OK] {item}")
     print("\nMissing headers:")
     for name, desc in missing:
-        print(f"  [MISSING] {name} — {desc}")
+        print(f"  [MISSING] {name} - {desc}")
     return 0
 
 
